@@ -14,9 +14,9 @@ This repository documents my progress, AWS services, customer scenarios, solutio
 | 01 | Cloud Computing Essentials | Completed |
 | 02 | Cloud First Steps | Completed |
 | 03 | Computing Solutions | Completed |
-| 04 | Networking Concepts | In Progress |
+| 04 | Networking Concepts | Completed |
 | 05 | Cloud Economics | Not Started |
-| 06 | Databases in Practice | Not Started |
+| 06 | Databases in Practice | Completed |
 | 07 | Connecting VPCs | Not Started |
 | 08 | First NoSQL Database | Not Started |
 | 09 | File Systems in the Cloud | Not Started |
